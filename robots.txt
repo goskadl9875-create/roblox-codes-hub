@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://goskadl9875-create.github.io/roblox-codes-hub/sitemap.xml
